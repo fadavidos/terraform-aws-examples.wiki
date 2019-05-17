@@ -7,5 +7,5 @@ I wanted to learned about Cloud and more specifically [AWS](https://aws.amazon.c
 
 I made many examples for explain step to step how to use AWS with Terraform.
 
-**[Example 1](https://github.com/fadavidos/terraform-aws-examples/tree/master/example1)**: Here you will find how to build a basic topology with high availability.
+**[Example 1](https://github.com/fadavidos/terraform-aws-examples/wiki/Example-1)**: Here you will find how to build a basic topology with high availability.
 
